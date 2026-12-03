@@ -67,7 +67,7 @@
 <!--START_SECTION:waka-->
 
 ```lua
-From: 21 August 2024 - To: 01 December 2026
+From: 21 August 2024 - To: 02 December 2026
 
 Total Time: 452 hrs 14 mins
 
