@@ -67,20 +67,20 @@
 <!--START_SECTION:waka-->
 
 ```lua
-From: 21 August 2024 - To: 29 December 2026
+From: 21 August 2024 - To: 30 December 2026
 
-Total Time: 453 hrs 5 mins
+Total Time: 453 hrs 53 mins
 
-JavaScript     244 hrs 38 mins       >>>>>>>>>>>>>------------   52.35 %
-Lua            25 hrs 43 mins        >------------------------   05.50 %
-zsh            16 hrs 1 min          >------------------------   03.43 %
-TypeScript     15 hrs 35 mins        >------------------------   03.34 %
-Other          14 hrs 12 mins        >------------------------   03.04 %
-Markdown       14 hrs 9 mins         >------------------------   03.03 %
+JavaScript     244 hrs 38 mins       >>>>>>>>>>>>>------------   52.25 %
+Lua            25 hrs 43 mins        >------------------------   05.49 %
+TypeScript     16 hrs 22 mins        >------------------------   03.50 %
+zsh            16 hrs 1 min          >------------------------   03.42 %
+Other          14 hrs 20 mins        >------------------------   03.06 %
+Markdown       14 hrs 9 mins         >------------------------   03.02 %
 C++            12 hrs 48 mins        >------------------------   02.74 %
 Text           12 hrs 35 mins        >------------------------   02.69 %
-JSON           10 hrs 58 mins        >------------------------   02.35 %
-Bash           10 hrs 44 mins        >------------------------   02.30 %
+JSON           10 hrs 58 mins        >------------------------   02.34 %
+Bash           10 hrs 44 mins        >------------------------   02.29 %
 ```
 
 <!--END_SECTION:waka-->
